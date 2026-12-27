@@ -64,6 +64,7 @@
 
 ## 下载
 
+- GitHub Release：[轻和小工具 v1.4](https://github.com/xiaochentx119/QingheToolbox/releases/tag/v1.4)
 - 蓝奏云下载：[轻和小工具 APK](https://wwbfl.lanzouu.com/it69g4kv9flg)
 - 提取密码：`2jm7`
 
