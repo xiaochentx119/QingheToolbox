@@ -64,7 +64,8 @@
 
 ## 下载
 
-请从 GitHub Releases 下载最新 APK 安装包。
+- 蓝奏云下载：[轻和小工具 APK](https://wwbfl.lanzouu.com/it69g4kv9flg)
+- 提取密码：`2jm7`
 
 ## 说明
 
