@@ -1,0 +1,29 @@
+# Secrets and local config — never commit these
+.env
+.env.*
+*.env
+local.properties
+gradle.properties
+*.keystore
+*.jks
+*.pem
+*.key
+*.p12
+google-services.json
+secrets.properties
+api-keys.properties
+config.properties
+
+# Build outputs
+.gradle/
+build/
+app/build/
+*/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
